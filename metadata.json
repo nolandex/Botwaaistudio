@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Patungan Bot",
+  "description": "WhatsApp Bot untuk menghitung patungan grup otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
